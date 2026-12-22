@@ -33,6 +33,24 @@
       margin: 0 0 14px;
       line-height: 1.1;
     }
+    @media (max-width: 800px) {
+      .site-header { height: 60px; }
+      .hero { padding: 32px 0 24px; }
+      .hero-meta { position: static; margin-top: 24px; flex-wrap: wrap; }
+      .eyebrow { margin-bottom: 14px; }
+      .lead, .workflow-copy > p:not(.eyebrow) { margin: 18px 0; }
+      .actions, .contact-actions { flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+      .work, .workflow, .experience, .capabilities, .contact { padding-block: 48px; }
+      .section-top { margin-bottom: 24px; }
+      .project { grid-template-rows: auto auto; }
+      .project-visual { height: auto; aspect-ratio: 1.9; }
+      .workflow-steps { margin-top: 24px; }
+      .timeline-item { padding-block: 20px; }
+      .social-links { margin-top: 24px; padding-top: 16px; gap: 12px 24px; }
+      .contact { padding-bottom: 24px; }
+      .site-footer { display: grid; gap: 4px; padding: 18px 0 24px; }
+      .site-footer span { display: inline; margin: 0; }
+    }
     </style>
 </head>
 <body>
