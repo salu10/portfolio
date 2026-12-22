@@ -1,1 +1,1 @@
-document.getElementById('year').textContent = new Date().getFullYear();
+document.documentElement.classList.add('js-ready');document.getElementById('year').textContent=new Date().getFullYear();const revealItems=document.querySelectorAll('[data-reveal]');const observer=new IntersectionObserver((entries)=>{entries.forEach((entry)=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}})},{threshold:.12});revealItems.forEach((item)=>observer.observe(item));
