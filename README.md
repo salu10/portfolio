@@ -4,7 +4,7 @@ A responsive static portfolio for Muhammad Salahuddin, a WordPress Developer bas
 
 ## Positioning
 
-The site presents verified professional experience across WordPress development, responsive frontend implementation, theme and plugin customisation, website maintenance, troubleshooting, on-page SEO, hosting/Cloudflare tasks and AI-assisted development workflows.
+The site presents verified professional experience across WordPress development, responsive frontend implementation, theme and plugin customisation, website maintenance, troubleshooting, on-page SEO, backlink creation, hosting/Cloudflare tasks and AI-assisted development workflows.
 
 Project entries are deliberately written as project experience rather than unsupported claims about business results. Private client details, credentials and confidential information are not included.
 
